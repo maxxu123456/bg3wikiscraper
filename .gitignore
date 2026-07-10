@@ -1,0 +1,7 @@
+.venv/
+work/
+mirror/
+*.zim
+libzim-main/
+__pycache__/
+.DS_Store
